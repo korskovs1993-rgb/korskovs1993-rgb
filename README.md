@@ -44,6 +44,9 @@
 | [Yatube API — финальный проект](https://github.com/korskovs1993-rgb/api-final-yatube-portfolio) | REST API с JWT-аутентификацией и подписками. |
 | [Django Testing](https://github.com/korskovs1993-rgb/django-testing-portfolio) | Тестирование приложения новостей на Django с pytest. |
 
+| [Movie Club API](https://github.com/korskovs1993-rgb/movie-club-api-portfolio) | API для рекомендаций фильмов на Flask. |
+| [VK-бот Практикума](https://github.com/korskovs1993-rgb/homework-bot-vk-portfolio) | Запрашивает статус проверки домашнего задания и отправляет уведомления во ВКонтакте. |
+
 ## Пет-проект
 
 - [NailMania](https://github.com/korskovs1993-rgb/NailMania)
