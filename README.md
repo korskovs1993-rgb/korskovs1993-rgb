@@ -47,6 +47,10 @@
 | [Movie Club API](https://github.com/korskovs1993-rgb/movie-club-api-portfolio) | API для рекомендаций фильмов на Flask. |
 | [VK-бот Практикума](https://github.com/korskovs1993-rgb/homework-bot-vk-portfolio) | Запрашивает статус проверки домашнего задания и отправляет уведомления во ВКонтакте. |
 
+| [What to Watch](https://github.com/korskovs1993-rgb/what-to-watch-flask-portfolio) | Веб-приложение с рекомендациями на Flask. |
+| [Blogicum — Sprint 4](https://github.com/korskovs1993-rgb/blogicum-portfolio) | Блог на Django с комментариями и модерацией. |
+| [Blogicum — Sprint 3](https://github.com/korskovs1993-rgb/blogicum-sprint3-portfolio) | Учебный блог на Django. |
+
 ## Пет-проект
 
 - [NailMania](https://github.com/korskovs1993-rgb/NailMania)
