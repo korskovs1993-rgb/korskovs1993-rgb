@@ -32,7 +32,15 @@
 **Интерфейс:** HTML, CSS, Bootstrap, Jinja2.  
 **Инструменты:** pytest, Postman, Git, GitHub, VS Code. Для учебной змейки использовал Pygame CE.
 
-## Учебные проекты
+## Избранные проекты
+
+- [Yatube API](https://github.com/korskovs1993-rgb/api-final-yatube-portfolio) — REST API на Django REST Framework с JWT, публикациями и подписками.
+- [Movie Club API](https://github.com/korskovs1993-rgb/movie-club-api-portfolio) — REST API на Flask и SQLAlchemy для управления рекомендациями.
+- [VK-бот Практикума](https://github.com/korskovs1993-rgb/homework-bot-vk-portfolio) — Бот проверяет статус домашней работы и отправляет уведомления во ВКонтакте.
+- [NailMania](https://github.com/korskovs1993-rgb/NailMania) — PWA для записи клиентов с расписанием и кабинетом мастера.
+
+<details>
+<summary>Все учебные проекты</summary>
 
 | Проект | О чём он |
 | --- | --- |
@@ -53,9 +61,7 @@
 | [Django Testing — YaNews и YaNote](https://github.com/korskovs1993-rgb/django-testing-suite-portfolio) | Учебные приложения Django и тесты на pytest и unittest. |
 | [Blogicum — материалы Sprint 4](https://github.com/korskovs1993-rgb/blogicum-sprint4-materials) | Учебные шаблоны и тесты для финального спринта. |
 
-## Пет-проект
-
-- [NailMania](https://github.com/korskovs1993-rgb/NailMania)
+</details>
 
 ## Статистика GitHub
 
