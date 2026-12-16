@@ -57,6 +57,12 @@
 
 - [NailMania](https://github.com/korskovs1993-rgb/NailMania)
 
+## Статистика GitHub
+
+<p align="center">
+  <img alt="Статистика GitHub профиля Егора" src="https://github-readme-stats-fast.vercel.app/api?username=korskovs1993-rgb&amp;theme=bear&amp;show_icons=true&amp;hide_border=true&amp;count_private=true&amp;locale=ru" />
+</p>
+
 ## Активность на GitHub за последние 12 месяцев
 
 <picture>
