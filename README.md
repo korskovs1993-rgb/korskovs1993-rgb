@@ -34,6 +34,8 @@
 
 | Проект | О чём он |
 | --- | --- |
+| [FitLife](https://github.com/korskovs1993-rgb/FitLife) | Консольное приложение для учёта тренировок на Python. |
+| [Змейка](https://github.com/korskovs1993-rgb/the-snake) | Игра на Python и Pygame CE. |
 | [Blogicum — первый спринт](https://github.com/korskovs1993-rgb/django-sprint1-new) | Учебный блог на Django. |
 | [Крестики-нолики](https://github.com/korskovs1993-rgb/tic_tac_toe) | Учебная игра на Python. |
 | [Тестирование бэкенда](https://github.com/korskovs1993-rgb/backend_test_homework) | Учебный репозиторий по тестированию. |
