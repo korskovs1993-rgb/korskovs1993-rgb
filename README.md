@@ -49,7 +49,6 @@
 | [What to Watch](https://github.com/korskovs1993-rgb/what-to-watch-flask-portfolio) | Веб-приложение с рекомендациями на Flask. |
 | [Blogicum — Sprint 4](https://github.com/korskovs1993-rgb/blogicum-portfolio) | Блог на Django с комментариями и модерацией. |
 | [Blogicum — Sprint 3](https://github.com/korskovs1993-rgb/blogicum-sprint3-portfolio) | Учебный блог на Django. |
-
 | [What to Watch — учебный форк](https://github.com/korskovs1993-rgb/What_To_Watch_Ref_In_API) | Материалы учебного проекта на Flask. |
 
 ## Пет-проект
