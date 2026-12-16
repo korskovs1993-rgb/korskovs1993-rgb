@@ -37,7 +37,7 @@
 - [Yatube API](https://github.com/korskovs1993-rgb/api-final-yatube-portfolio) — REST API на Django REST Framework с JWT, публикациями и подписками.
 - [Movie Club API](https://github.com/korskovs1993-rgb/movie-club-api-portfolio) — REST API на Flask и SQLAlchemy для управления рекомендациями.
 - [VK-бот Практикума](https://github.com/korskovs1993-rgb/homework-bot-vk-portfolio) — Бот проверяет статус домашней работы и отправляет уведомления во ВКонтакте.
-- [NailMania](https://github.com/korskovs1993-rgb/NailMania) — PWA для записи клиентов с расписанием и кабинетом мастера.
+- [Змейка](https://github.com/korskovs1993-rgb/the-snake) — игра на Pygame CE с игровым циклом, управлением и проверкой столкновений.
 
 <details>
 <summary>Все учебные проекты</summary>
