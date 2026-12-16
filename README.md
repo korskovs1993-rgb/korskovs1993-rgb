@@ -40,6 +40,10 @@
 | [Крестики-нолики](https://github.com/korskovs1993-rgb/tic_tac_toe) | Учебная игра на Python. |
 | [Тестирование бэкенда](https://github.com/korskovs1993-rgb/backend_test_homework) | Учебный репозиторий по тестированию. |
 
+| [Yatube API](https://github.com/korskovs1993-rgb/api-yatube-portfolio) | REST API для публикаций, групп и комментариев. |
+| [Yatube API — финальный проект](https://github.com/korskovs1993-rgb/api-final-yatube-portfolio) | REST API с JWT-аутентификацией и подписками. |
+| [Django Testing](https://github.com/korskovs1993-rgb/django-testing-portfolio) | Тестирование приложения новостей на Django с pytest. |
+
 ## Пет-проект
 
 - [NailMania](https://github.com/korskovs1993-rgb/NailMania)
