@@ -1,16 +1,15 @@
-## Hi there 👋
+# Привет, я Егор
 
-<!--
-**korskovs1993-rgb/korskovs1993-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Изучаю бэкенд-разработку на курсе «Python-разработчик Плюс» в Яндекс Практикуме. Работаю с Python, Django, Django REST Framework и pytest.
 
-Here are some ideas to get you started:
+## Учебные проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Проект | О чём он |
+| --- | --- |
+| [Blogicum — первый спринт](https://github.com/korskovs1993-rgb/django-sprint1-new) | Учебный блог на Django. |
+| [Крестики-нолики](https://github.com/korskovs1993-rgb/tic_tac_toe) | Учебная игра на Python. |
+| [Тестирование бэкенда](https://github.com/korskovs1993-rgb/backend_test_homework) | Учебный репозиторий по тестированию. |
+
+## Пет-проект
+
+- [NailMania](https://github.com/korskovs1993-rgb/NailMania)
