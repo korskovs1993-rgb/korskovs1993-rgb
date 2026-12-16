@@ -4,11 +4,31 @@
 
 ## Стек
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python" />
+  <img width="12" alt="" />
+  <img src="https://skillicons.dev/icons?i=django" height="40" alt="Django" />
+  <img width="12" alt="" />
+  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="Flask" />
+  <img width="12" alt="" />
+  <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" />
+  <img width="12" alt="" />
+  <img src="https://skillicons.dev/icons?i=sqlite" height="40" alt="SQLite" />
+</div>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" />
+  <img width="12" alt="" />
+  <img src="https://skillicons.dev/icons?i=github" height="40" alt="GitHub" />
+  <img width="12" alt="" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
+  <img width="12" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40" alt="Postman" />
+  <img width="12" alt="" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="40" alt="pytest" />
+</div>
+
+С Django REST Framework пишу API. Для учебной змейки использовал Pygame CE.
 
 ## Учебные проекты
 
@@ -22,7 +42,7 @@
 
 - [NailMania](https://github.com/korskovs1993-rgb/NailMania)
 
-## Активность на GitHub
+## Активность на GitHub за последние 12 месяцев
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
