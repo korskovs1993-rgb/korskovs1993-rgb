@@ -1,6 +1,6 @@
 # Привет, я Егор
 
-Изучаю бэкенд-разработку на курсе «Python-разработчик Плюс» в Яндекс Практикуме. Работаю с Python, Django, Django REST Framework и pytest.
+Изучаю бэкенд-разработку на курсе «Python-разработчик Плюс» в Яндекс Практикуме. Пишу на Python, разрабатываю веб-приложения на Django и Flask, тестирую их с pytest.
 
 ## Стек
 
@@ -9,7 +9,7 @@
   <img width="12" alt="" />
   <img src="https://skillicons.dev/icons?i=django" height="40" alt="Django" />
   <img width="12" alt="" />
-  <img src="https://skillicons.dev/icons?i=flask" height="40" alt="Flask" />
+  <img src="https://skillicons.dev/icons?i=flask&theme=light" height="40" alt="Flask" />
   <img width="12" alt="" />
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML" />
   <img width="12" alt="" />
@@ -28,7 +28,9 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" height="40" alt="pytest" />
 </div>
 
-С Django REST Framework пишу API. Для учебной змейки использовал Pygame CE.
+**Бэкенд:** Python, Django, Django REST Framework, Flask, SQLAlchemy, SQLite.  
+**Интерфейс:** HTML, CSS, Bootstrap, Jinja2.  
+**Инструменты:** pytest, Postman, Git, GitHub, VS Code. Для учебной змейки использовал Pygame CE.
 
 ## Учебные проекты
 
@@ -39,17 +41,16 @@
 | [Blogicum — первый спринт](https://github.com/korskovs1993-rgb/django-sprint1-new) | Учебный блог на Django. |
 | [Крестики-нолики](https://github.com/korskovs1993-rgb/tic_tac_toe) | Учебная игра на Python. |
 | [Тестирование бэкенда](https://github.com/korskovs1993-rgb/backend_test_homework) | Учебный репозиторий по тестированию. |
-
 | [Yatube API](https://github.com/korskovs1993-rgb/api-yatube-portfolio) | REST API для публикаций, групп и комментариев. |
 | [Yatube API — финальный проект](https://github.com/korskovs1993-rgb/api-final-yatube-portfolio) | REST API с JWT-аутентификацией и подписками. |
 | [Django Testing](https://github.com/korskovs1993-rgb/django-testing-portfolio) | Тестирование приложения новостей на Django с pytest. |
-
 | [Movie Club API](https://github.com/korskovs1993-rgb/movie-club-api-portfolio) | API для рекомендаций фильмов на Flask. |
 | [VK-бот Практикума](https://github.com/korskovs1993-rgb/homework-bot-vk-portfolio) | Запрашивает статус проверки домашнего задания и отправляет уведомления во ВКонтакте. |
-
 | [What to Watch](https://github.com/korskovs1993-rgb/what-to-watch-flask-portfolio) | Веб-приложение с рекомендациями на Flask. |
 | [Blogicum — Sprint 4](https://github.com/korskovs1993-rgb/blogicum-portfolio) | Блог на Django с комментариями и модерацией. |
 | [Blogicum — Sprint 3](https://github.com/korskovs1993-rgb/blogicum-sprint3-portfolio) | Учебный блог на Django. |
+
+| [What to Watch — учебный форк](https://github.com/korskovs1993-rgb/What_To_Watch_Ref_In_API) | Материалы учебного проекта на Flask. |
 
 ## Пет-проект
 
