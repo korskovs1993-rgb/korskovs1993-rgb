@@ -43,6 +43,7 @@
 
 | Проект | О чём он |
 | --- | --- |
+| [SprintBoard](https://github.com/korskovs1993-rgb/sprintboard) | Командный трекер задач на Django с историей изменений и документацией OpenAPI. |
 | [FitLife](https://github.com/korskovs1993-rgb/FitLife) | Консольное приложение для учёта тренировок на Python. |
 | [Змейка](https://github.com/korskovs1993-rgb/the-snake) | Игра на Python и Pygame CE. |
 | [Blogicum — первый спринт](https://github.com/korskovs1993-rgb/django-sprint1-new) | Учебный блог на Django. |
